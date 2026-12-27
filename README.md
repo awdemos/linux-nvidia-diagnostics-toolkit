@@ -1,12 +1,5 @@
 # Linux NVIDIA Diagnostics Toolkit
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/linux-nvidia-diagnostics-toolkit/releases/download/intro-video/awdemos-linux-nvidia-diagnostics-toolkit-intro.mp4?v=3"><img src="https://github.com/awdemos/linux-nvidia-diagnostics-toolkit/releases/download/intro-video/awdemos-linux-nvidia-diagnostics-toolkit-preview.gif?v=3" alt="NVIDIA Diagnostics intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/linux-nvidia-diagnostics-toolkit/releases/download/intro-video/awdemos-linux-nvidia-diagnostics-toolkit-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/linux-nvidia-diagnostics-toolkit/releases/download/intro-video/awdemos-linux-nvidia-diagnostics-toolkit-poster.jpg?v=3">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 Read-only diagnostic scripts and field checklists for Linux NVIDIA driver, Secure Boot, PCIe link, power, and memory-pressure triage.
 
 Every tool in `bin/` is **read-only**. Nothing reloads modules, changes clock or power limits, prompts for a `sudo` password, or modifies configuration files. Run scripts as a normal user first; a few kernel log and PCIe config-space details become visible only when run as root or with passwordless read access.
