@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+nv-diag-report/
+*.log.gz
