@@ -1,5 +1,7 @@
 # Linux NVIDIA Diagnostics Toolkit
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 Read-only diagnostic scripts and field checklists for Linux NVIDIA driver, Secure Boot, PCIe link, power, and memory-pressure triage.
 
 Every tool in `bin/` is **read-only**. Nothing reloads modules, changes clock or power limits, prompts for a `sudo` password, or modifies configuration files. Run scripts as a normal user first; a few kernel log and PCIe config-space details become visible only when run as root or with passwordless read access.
